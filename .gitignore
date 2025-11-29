@@ -1,0 +1,52 @@
+# Flutter SDK
+flutter_sdk/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Env
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Flutter Project
+sentinel/.dart_tool/
+sentinel/.flutter-plugins
+sentinel/.flutter-plugins-dependencies
+sentinel/.pub-cache/
+sentinel/build/
+sentinel/ios/Flutter/Generated.xcconfig
+sentinel/ios/Flutter/flutter_export_environment.sh
+sentinel/ios/Flutter/app.flx
+sentinel/ios/Flutter/app.zip
+sentinel/ios/Flutter/flutter_assets/
+sentinel/ios/ServiceDefinitions.json
+sentinel/ios/Runner/GeneratedPluginRegistrant.*
+sentinel/android/local.properties
+
+# OS
+.DS_Store
+Thumbs.db
